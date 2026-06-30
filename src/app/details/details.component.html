@@ -1,0 +1,54 @@
+@if (info) {
+    <section>
+        <div class="auu">
+                    <div class="">
+                        <img [src]="info.image" alt="">
+                    </div>
+                    <div class="child-div">
+                        <p class="name">{{info.name}}</p>
+                        <hr>
+                        <div class="price">{{info.price}}$</div>
+                        <br>
+                        <p>
+                          Lorem, ipsum dolor 
+                          sit amet consectetur 
+                          adipisicing elit. 
+                          Nobis dolorum cum 
+                          culpa eos consequatur 
+                          ut nesciunt eveniet ea 
+                          dignissimos fugiat 
+                          ducimus id, magni 
+                          exercitationem 
+                          dolores dolorem 
+                          quam! Tempore, 
+                          officiis perferendis!
+                        </p>
+                        <div class="logo">
+                        <p class="" [style.color]="info.nuts ? 'green' : 'red'"> Nuts:
+                            @if (info.nuts) {
+                              <i class="fas fa-check-circle text-green"></i>
+                            } @else {
+                              <i class="fas fa-times-circle text-red"></i>
+                            }
+                          </p>
+                          <p class="" [style.color]="info.vegeterian ? 'green' : 'red'"> Vegeterian:
+                            @if (info.vegeterian) {
+                              <i class="fas fa-check-circle text-green"></i>
+                            } @else {
+                              <i class="fas fa-times-circle text-red"></i>
+                            }
+                          </p>
+                        </div>  
+                        <div class="div-A">
+                          <p class="spicnes">Spiciness: {{info.spiciness}}</p>
+                        <button class="button" (click)="addToBasket(info.id)">
+                          Add to Cart
+                        </button>
+                        </div>  
+                      </div>
+                      <div class="">
+
+                      </div>
+        </div>
+    </section>
+}

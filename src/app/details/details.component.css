@@ -1,0 +1,150 @@
+.auu {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 80px;
+}
+.name {
+  font-size: 35px;
+  font-weight: bold;
+}
+.price {
+    font-weight: bold;
+    font-size: 20px;
+}
+.child-div {
+  width: 370px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.spicnes {
+  margin-left: 125px;
+}
+.button {
+  display: inline-block;
+  padding: 15px 30px;
+  background: linear-gradient(45deg, #7c3aed, #7c3aed);
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+.button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(100%) rotateX(90deg);
+  transition: transform 0.3s ease-in-out;
+}
+.button:hover::before {
+  transform: translateY(0) rotateX(0);
+}
+.button::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  width: calc(100% + 10px);
+  height: calc(100% + 10px);
+  border-radius: 15px;
+  border: 1px solid #7c3aed;
+  z-index: -1;
+}
+.button:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  transform: scale(1.05);
+}
+.button:active {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transform: scale(0.95);
+}
+.div-A {
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 1024px) {
+  .auu {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    margin-top: 50px;
+  }
+  .child-div {
+    width: 80%;
+  }
+  .name {
+    font-size: 28px;
+    text-align: center;
+  }
+  .price {
+    font-size: 18px;
+    text-align: center;
+  }
+  .spicnes {
+    margin-left: 0;
+    text-align: center;
+  }
+  .logo {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .img {
+    width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  .auu {
+    margin-top: 40px;
+    gap: 20px;
+  }
+  .name {
+    font-size: 24px;
+  }
+  .price {
+    font-size: 16px;
+  }
+  .child-div {
+    width: 90%;
+  }
+  .button {
+    font-size: 16px;
+    padding: 12px 25px;
+  }
+  .button::after {
+    border-radius: 12px;
+  }
+  .img {
+    width: 100%;
+  }
+}
+@media (max-width: 320px) {
+  .name {
+    font-size: 20px;
+  }
+  .price {
+    font-size: 14px;
+  }
+  .button {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+  .spicnes {
+    font-size: 14px;
+  }
+  .img {
+    width: 100%;
+  }
+}

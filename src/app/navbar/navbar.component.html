@@ -1,0 +1,53 @@
+<nav id="navbar" class="navbar navbar-expand-lg bg-body-tertiary">
+  
+    <div class="container-fluid">
+      <div class="step-A">
+        <a class="navbar-brand ramea" href="#">Step Ordering</a>
+      </div>
+      <div>
+        <button class="theme-toggle-button" (click)="toggleTheme()">{{ isDarkMode ? '🌙 Dark' : '☀️ Light' }}</button>
+      </div>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+          <a class="nav-link" routerLink="/" routerLinkActive="mimdinare">
+            <button class="button">
+                <span class="text">Home</span>
+                <div class="wave"></div>
+            </button></a>
+            <button class="shadow__btn kargi trakiv2" routerLink="/reg" [style.display]="tools.enigmaV2 ? 'none' : 'flex' ">register</button>
+            <button class="shadow__btn kargi" routerLink="/log" [style.display]="tools.enigmaV2 ? 'none' : 'flex' ">Sign In</button>
+          <a class="nav-link" routerLink="cart" routerLinkActive="mimdinare"><button class="cssbuttons-io-button" [style.display]="tools.enigmaV2 ? 'flex' : 'none' ">
+            Cart
+            <div class="icon">
+              <svg
+                height="24"
+                width="24"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path d="M0 0h24v24H0z" fill="none"></path>
+                <path
+                  d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+            </div>
+          </button></a>
+          <button class="shadow__btn kargi traki" [style.display]="tools.enigmaV2 ? 'flex' : 'none' " (click)="LogOut()">Log Out</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+
+
+  
+
+
+
+  
+
+
+
+

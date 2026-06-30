@@ -1,0 +1,13 @@
+.light-theme {
+  --bg-color: #f8f6fe;
+  --text-color: #000000;
+}
+.dark-theme {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+}
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}

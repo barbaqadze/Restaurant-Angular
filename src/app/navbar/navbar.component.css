@@ -1,0 +1,303 @@
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  top: 0;
+  width: 100%;
+  background-color: transparent !important;
+  backdrop-filter: blur(10px) brightness(80%);
+  z-index: 1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  padding: 10px 0;
+  transition: background-color 0.3s ease;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+nav a:hover {
+  color: #7c3aed;
+  transform: scale(1.05);
+}
+.navbar-expand-lg .navbar-collapse {
+  display: flex !important;
+  flex-basis: auto;
+  justify-content: flex-end;
+}
+.navbar-expand-lg .navbar-nav {
+  flex-direction: row;
+  display: flex;
+  gap: 40px;
+  font-weight: bold;
+  align-items: center;
+} 
+.cssbuttons-io-button {
+  background: #a370f0;
+  color: white;
+  font-family: inherit;
+  padding: 0.35em;
+  padding-left: 1.2em;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 30px;
+  border: none;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  box-shadow: inset 0 0 1.6em -0.6em #714da6;
+  overflow: hidden;
+  position: relative;
+  padding-right: 3.3em;
+  cursor: pointer;
+  width: 131px;
+  height: 43px;
+}
+.cssbuttons-io-button .icon {
+  background: white;
+  margin-left: 1em;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.2em;
+  width: 2.2em;
+  border-radius: 0.7em;
+  box-shadow: 0.1em 0.1em 0.6em 0.2em #7b52b9;
+  right: 0.3em;
+  transition: all 0.3s;
+}
+.cssbuttons-io-button:hover .icon {
+  width: calc(100% - 0.6em);
+}
+.cssbuttons-io-button .icon svg {
+  width: 1.1em;
+  transition: transform 0.3s;
+  color: #7b52b9;
+}
+.cssbuttons-io-button:hover .icon svg {
+  transform: translateX(0.1em);
+}
+.cssbuttons-io-button:active .icon {
+  transform: scale(0.95);
+}
+.button {
+  width: 130px;
+  height: 40px;
+  padding: 20px 40px;
+  position: relative;
+  display: block;
+  text-decoration: none;
+  overflow: hidden;
+  border: 0;
+  cursor: pointer;
+  border-radius: 2rem;
+  box-shadow: 0 0 5px 0px rgba(0, 0, 0, 0.5);
+}
+.button:hover .wave {
+  top: -120px;
+}
+.text {
+  position: relative;
+  z-index: 1;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  bottom: 9px;
+}
+.wave {
+  width: 200px;
+  height: 200px;
+  background-color: #7b52b9;
+  box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.5);
+  position: absolute;
+  left: 0;
+  top: -70px;
+  transition: 0.4s;
+}
+.wave::before, a .wave::after {
+  width: 200%;
+  height: 200%;
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -75%);
+}
+.wave::before {
+  border-radius: 45%;
+  background-color: #7b52b9;
+  animation: wave 5s linear infinite;
+}
+.wave::after {
+  border-radius: 40%;
+  background-color: rgba(20, 20, 20, 0.5);
+  animation: wave 10s linear infinite;
+}
+@keyframes wave {
+  0% {
+    transform: translate(-50%, -75%) rotate(0deg);
+  }
+
+  100% {
+    transform: translate(-50%, -75%) rotate(300deg);
+  }
+}
+#navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: top 0.3s ease;
+  backdrop-filter: blur(10px) brightness(80%);
+  background-color: rgba(124, 58, 237, 0.9);
+}
+.ramea {
+  font-size: 30px;
+  color: rgba(124, 58, 237, 0.9);
+  text-shadow: -1px -1px 0 rgb(255, 255, 255), -1px -1px 0 rgb(255, 255, 255), -1px  -1px 0 rgb(255, 255, 255), -1px  -1px 0 rgb(255, 255, 255);
+  font-weight: bold;
+}
+.theme-toggle-button {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+.theme-toggle-button:hover {
+  background-color: white;
+  color: #58ed3a;
+}
+.shadow__btn {
+  padding: 10px 20px;
+  border: none;
+  font-size: 17px;
+  color: #fff;
+  border-radius: 7px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: 0.5s;
+  transition-property: box-shadow;
+  border-radius: 2rem;
+  width: 130px;
+  height: 40px;
+}
+.shadow__btn {
+  background: #58ed3a;
+  box-shadow: 0 0 25px #58ed3a;
+}
+.shadow__btn:hover {
+  box-shadow: 0 0 5px #58ed3a,
+              0 0 25px #58ed3a,
+              0 0 50px #58ed3a,
+              0 0 100px #58ed3a;
+}
+.kargi {
+  display: flex;
+  font-size: 13px;
+  align-items: center;
+  justify-content: center;
+}
+.traki {
+  background-color: red;
+    box-shadow: 0 0 25px red;
+}
+.traki:hover {
+  box-shadow: 0 0 5px red,
+              0 0 25px red,
+              0 0 50px red,
+              0 0 100px red;
+}
+.trakiv2 {
+  background: #403aed;
+  box-shadow: 0 0 25px #403aed;
+}
+.trakiv2:hover {
+  box-shadow: 0 0 5px #403aed,
+              0 0 25px #403aed,
+              0 0 50px #403aed,
+              0 0 100px #403aed;
+}
+@media (max-width: 480px) {
+  nav {
+    padding: 8px 0;
+  }
+  .navbar-expand-lg .navbar-collapse {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .navbar-expand-lg .navbar-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  .cssbuttons-io-button {
+    width: 100%;
+    height: 40px;
+    font-size: 14px;
+  }
+  .cssbuttons-io-button .icon {
+    height: 2em;
+    width: 2em;
+  }
+  .shadow__btn {
+    width: 100%;
+    height: 40px;
+    font-size: 15px;
+  }
+  .ramea {
+    font-size: 22px;
+    text-align: center;
+  }
+  .theme-toggle-button {
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+  .button {
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+  }
+  .text {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+  .wave {
+    top: -90px;
+  }
+  .kargi {
+    flex-direction: column;
+    font-size: 12px;
+  }
+}
+@media (max-width: 768px) {
+  .navbar-expand-lg .navbar-nav {
+    gap: 25px;
+  }
+  .ramea {
+    font-size: 26px;
+  }
+  .cssbuttons-io-button {
+    font-size: 15px;
+    height: 42px;
+    width: 100%;
+  }
+  .shadow__btn {
+    width: 100%;
+    font-size: 16px;
+  }
+  .button {
+    width: 100%;
+    padding: 15px;
+  }
+  .container-fluid {
+    display: flex;
+    flex-wrap: inherit;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+}

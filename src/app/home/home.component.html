@@ -1,0 +1,91 @@
+<router-outlet></router-outlet>
+<body>
+    <section><h1 class="h1-B">Fast and efficient, online ordering you must try.</h1></section>
+<h1 class="h1-A">Categories</h1>
+
+<div class="yvelaze-main">
+    <div class="child-C">
+        <ul>
+            <li [class.mimdinare]="activeCategory == 0" (click)="showAllCards()">All</li>
+            @for (item of categories; track $index) {
+                <li [class.mimdinare]="item.id == activeCategory" (click)="getByCategory(item.id)">{{item.name}}</li>
+            }
+        </ul>
+    </div>
+<div class="mini-main">
+    <div class="child-A">
+        <div class="filter">
+            <div class="spc">
+                <label for="">Spiciness: {{spiciness == "-1" ? 'Not Chosen': spiciness}}</label>
+                <input type="range" min="-1" max="4" [(ngModel)]="spiciness">
+            </div>
+            <div class="field">
+                <input type="checkbox" [(ngModel)]="nuts">
+                <label for="">Nuts</label>
+            </div>
+            <div class="field">
+                <input type="checkbox" [(ngModel)]="vegetarian">
+                <label for="">Vegeterian</label>
+            </div>
+            <button class="button-A" (click)="showAllCards()">RESET</button>
+            <button class="button-A" (click)="filter()">APPLY FILTER</button>
+        </div>
+    </div>
+    <div class="child-B">
+        <div class="products">
+            @for (item of productList; track $index) {
+                <div class="card">
+                    <div class="card__shine"></div>
+                    <div class="card__glow"></div>
+                    <div class="card__content">
+                        <img [src]="item.image" alt="">
+                      <div class="card__text">
+                        <p class="card__title">{{item.name}}</p>
+                        <p class="card__description">Spiciness: {{item.spiciness}}</p>
+                        <p class="card__description" [style.color]="item.nuts ? 'green' : 'red'"> Nuts:
+                            @if (item.nuts) {
+                              <i class="fas fa-check-circle text-green"></i>
+                            } @else {
+                              <i class="fas fa-times-circle text-red"></i>
+                            }
+                          </p>
+                          <p class="card__description" [style.color]="item.vegeterian ? 'green' : 'red'"> Vegeterian:
+                            @if (item.vegeterian) {
+                              <i class="fas fa-check-circle text-green"></i>
+                            } @else {
+                              <i class="fas fa-times-circle text-red"></i>
+                            }
+                          </p>
+                      </div>
+                      <div class="card__footer">
+                        <div class="card__price">{{item.price}}$</div>
+                        <div class="card__button">
+                          <a height="16" width="16" viewBox="0 0 24 24" [style.display]="service.enigmaV2 ? 'flex' : 'none' "  (click)="addToBasket(item.id)">+</a>
+                        </div>
+                        <div class="card__button rame-A">
+                          <button class="rame-AA" height="16" width="16" viewBox="0 0 24 24" [style.display]="service.enigmaV2 ? 'flex' : 'none' " (click)="goToDetails(item.id)" routerLink="/details">Details</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+            }
+            @empty {
+                <div class="nothing">
+                    <img src="/nothing.webp" alt="">
+                    <h1>Nothing Found...</h1>
+                </div>
+            
+                }
+        </div>
+    </div>
+</div>    
+</div>
+</body>
+
+
+
+
+
+
+
+

@@ -1,0 +1,27 @@
+<section><h1 class="h1-B">My cart</h1></section>
+<h1 class="h1-A">Cart</h1>
+<div class="remove-div">
+  <button class="btn">
+    <span class="btn-text-one" (click)="removeAll()">removeAll</span>
+    <span class="btn-text-two"(click)="removeAll()"><i class="fa-solid fa-trash"></i></span>
+</button>
+</div>
+<div class="cards-A">
+  @for (item of basket; track $index) {
+      <div class="card">
+          <div class="card__shine"></div>
+          <div class="card__glow"></div>
+            <div class="card__content">
+              <img [src]="item.product.image" class="img-fluid rounded-start" alt="...">
+              <h5 class="card__title">{{item.product.name}}</h5>
+            </div>
+            <div class="card__text">
+                <h5 class="card__description">Price: {{item.product.price * item.quantity}}</h5>
+                <h5 class="card__description">Quantity: {{item.quantity}}</h5>
+                <button class="btn btn-success rame" (click)="updateBasket(item, enigma)">+</button>
+                <button class="btn btn-warning rame-A"(click)="updateBasketLow(item, enigma)">-</button>
+                <button class="btn btn-danger" (click)="delateProductFromBasket(item.product.id)">Remove</button>
+              </div>
+            </div>
+  }
+</div>
